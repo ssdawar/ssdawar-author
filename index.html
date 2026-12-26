@@ -2,104 +2,298 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SSDawar | Santosh Dawar</title>
-<style>
-  <meta name="description" content="Santosh Dawar (SSDawar) की आधिकारिक लेखक वेबसाइट। यहाँ उनकी पुस्तकें, संघर्ष का नया सवेरा, कविताएँ और लेखन यात्रा पढ़ें।">
-<meta name="description" content="SSDawar लेखक, कंटेंट क्रिएटर और संघर्ष का नया सवेरा पुस्तक के लेखक हैं। उनकी लेखनी, विचार और रचनाओं से जुड़ें।">
-<meta name="author" content="Santosh Dawar">
-*{box-sizing:border-box}
-body{margin:0;background:#101010;color:#eee;font-family:Georgia,serif}
-header{text-align:center;padding:35px 15px;background:#191919;border-bottom:2px solid #c9a44c}
-header h1{color:#e5c16b;font-size:38px;margin:0}
-nav{text-align:center;background:#222;padding:16px}
-nav a{color:#e5c16b;text-decoration:none;margin:8px}
-section{padding:30px 18px;max-width:850px;margin:auto}
-h2{color:#e5c16b}
-.hero{text-align:center;padding:55px 15px}
-.hero h2{font-size:32px}
-.card{background:#202020;padding:22px;border:1px solid #80672f;border-radius:12px;margin:18px 0}
-.book{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.book img{width:190px;max-width:100%;height:auto;border-radius:7px}
-.btn{display:inline-block;background:#c9a44c;color:#111;padding:12px 18px;border-radius:6px;text-decoration:none;margin-top:10px}
-footer{text-align:center;background:#222;padding:25px;color:#aaa}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SSDawar | Santosh Dawar - आधिकारिक वेबसाइट</title>
+
+  <meta name="description" content="Santosh Dawar (SSDawar) की आधिकारिक लेखक वेबसाइट। उनकी पुस्तक संघर्ष का नया सवेरा, कविताएँ और लेखन यात्रा पढ़ें।">
+  <meta name="author" content="Santosh Dawar">
+  <meta name="theme-color" content="#101010">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #101010;
+      color: #eee;
+      font-family: Georgia, serif;
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      padding: 35px 15px;
+      background: #191919;
+      border-bottom: 2px solid #c9a44c;
+    }
+
+    header h1 {
+      color: #e5c16b;
+      font-size: 38px;
+      margin: 0;
+    }
+
+    nav {
+      text-align: center;
+      background: #222;
+      padding: 16px 8px;
+    }
+
+    nav a {
+      color: #e5c16b;
+      text-decoration: none;
+      margin: 8px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    section {
+      padding: 30px 18px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #e5c16b;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 55px 15px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+    }
+
+    .card {
+      background: #202020;
+      padding: 22px;
+      border: 1px solid #80672f;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    .book {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .book img {
+      width: 190px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 7px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #c9a44c;
+      color: #111;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin: 7px 5px 0 0;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #f0d58b;
+    }
+
+    .poem {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 20px;
+      text-align: center;
+      background: #202020;
+      border-left: 3px solid #c9a44c;
+      border-radius: 8px;
+    }
+
+    .poem h3 {
+      color: #e5c16b;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      padding: 25px;
+      color: #aaa;
+      border-top: 1px solid #80672f;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      .hero h2 {
+        font-size: 25px;
+      }
+
+      .book {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .book img {
+        width: 170px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header>
-<h1>SSDawar ✍️</h1>
-<p>लेखक | Santosh Dawar</p>
-</header>
-<nav>
-<a href="#home">होम</a>
-<a href="#about">परिचय</a>
-<a href="#books">पुस्तकें</a>
-<a href="#poetry">कविताएँ</a>
-</nav>
-<div class="poem">
-  <h3>मेरे कल के लिए अपना आज खोने वाला</h3>
-  <p>SSDawar की डायरी से — पिता के संघर्ष और त्याग को समर्पित।</p>
-</div><section class="hero" id="home">
-<h2>शब्दों से पहचान बनाना है...</h2>
-<p>मेरे विचार, मेरी कलम और मेरी लेखन यात्रा में आपका स्वागत है।</p>
-<a class="btn" href="#books">मेरी पुस्तकें देखें</a>
-</section>
-<section id="about">
-<h2>लेखक परिचय</h2>
-<div class="card">
-  
-<img src="santosh-dawar.jpg.jpg"
-alt="Santosh Dawar SSDawar"
-style="width:160px;height:160px;object-fit:cover;border-radius:50%;display:block;margin:20px auto;border:3px solid #c9a44c;">
 
-<h3 style="text-align:center;color:#e5c16b;">
-Santosh Dawar (SSDawar)
-</h3>
-<p style="text-align:center;">लेखक ✍️ | Content Creator</p>
-  
-<p>नमस्कार! मैं संतोष दावर (SSDawar) हूँ। लेखन मेरे विचारों और अनुभवों को शब्दों में व्यक्त करने का माध्यम है। मेरा उद्देश्य अपनी रचनाओं से पाठकों तक प्रेरणा और ज्ञान पहुँचाना है।</p>
-</div>
-</section>
-<section id="books">
-<h2>📚 मेरी पुस्तकें</h2>
-<div class="card book">
-<img src="SSDawar_Sangharsh_KDP_Cover.jpg" alt="संघर्ष का नया सवेरा पुस्तक कवर"><div>
-<h3>संघर्ष का नया सवेरा</h3>
-<p>लेखक: Santosh Dawar (SSDawar)</p>
-<p>संघर्ष, उम्मीद और जीवन के अनुभवों पर आधारित मेरी पुस्तक।</p>
-<p>उपलब्ध: Amazon Kindle</p>
-<p>खरीदने का लिंक जल्द जोड़ा जाएगा।</p>
-  
-<p>उपलब्ध: Amazon और Flipkart</p>
+  <header>
+    <h1>SSDawar ✍️</h1>
+    <p>लेखक | Santosh Dawar</p>
+  </header>
 
-<a class="btn"
-href="https://amzn.in/d/0h8mmubL"
-target="_blank">
-Amazon पर खरीदें 📦
-</a>
+  <nav>
+    <a href="#home">होम</a>
+    <a href="#about">परिचय</a>
+    <a href="#books">पुस्तकें</a>
+    <a href="#poetry">कविताएँ</a>
+  </nav>
 
-<a class="btn"
-href="https://dl.flipkart.com/s/EfqVSrNNNN"
-target="_blank">
-Flipkart पर खरीदें 🛒
-</a>
+  <section class="hero" id="home">
+    <h2>शब्दों से पहचान बनाना है...</h2>
+    <p>
+      मेरे विचार, मेरी कलम और मेरी लेखन यात्रा में
+      आपका स्वागत है।
+    </p>
+    <a class="btn" href="#books">मेरी पुस्तकें देखें</a>
+  </section>
 
-</div>
-</div>
-<div class="card">
-<h3>मोबाइल रिपेयरिंग की संपूर्ण शिक्षा</h3>
-<p>आगामी पुस्तक — बेसिक से IC लेवल तक।</p>
-</div>
-</section>
-<section id="poetry">
-<h2>✍️ मेरी कविताएँ</h2>
-<div class="card">
-<p>SSDawar की डायरी से — मेरी कलम से निकले शब्द, मेरे दिल और जीवन की कहानी कहते हैं।</p>
-</div>
-</section>
-<footer>
-<p>© 2026 SSDawar | Made with ❤️ by Santosh Dawar</p>
-</footer>
+  <div class="poem">
+    <h3>मेरे कल के लिए अपना आज खोने वाला</h3>
+    <p>
+      SSDawar की डायरी से —
+      पिता के संघर्ष और त्याग को समर्पित।
+    </p>
+  </div>
+
+  <section id="about">
+    <h2>लेखक परिचय</h2>
+
+    <div class="card">
+
+      <img
+        src="santosh-dawar.jpg.jpg"
+        alt="Santosh Dawar SSDawar"
+        style="width:160px;height:160px;object-fit:cover;border-radius:50%;display:block;margin:20px auto;border:3px solid #c9a44c;"
+      >
+
+      <h3 style="text-align:center;color:#e5c16b;">
+        Santosh Dawar (SSDawar)
+      </h3>
+
+      <p style="text-align:center;">
+        लेखक ✍️ | Content Creator
+      </p>
+
+      <p>
+        नमस्कार! मैं संतोष दावर (SSDawar) हूँ।
+        लेखन मेरे विचारों और अनुभवों को शब्दों में
+        व्यक्त करने का माध्यम है। मेरा उद्देश्य अपनी
+        रचनाओं से पाठकों तक प्रेरणा और ज्ञान पहुँचाना है।
+      </p>
+
+    </div>
+  </section>
+
+  <section id="books">
+    <h2>📚 मेरी पुस्तकें</h2>
+
+    <div class="card book">
+
+      <img
+        src="SSDawar_Sangharsh_KDP_Cover.jpg"
+        alt="संघर्ष का नया सवेरा पुस्तक कवर"
+      >
+
+      <div>
+        <h3>संघर्ष का नया सवेरा</h3>
+
+        <p>लेखक: Santosh Dawar (SSDawar)</p>
+
+        <p>
+          संघर्ष, उम्मीद और जीवन के अनुभवों पर
+          आधारित मेरी पुस्तक।
+        </p>
+
+        <p>अब ऑनलाइन उपलब्ध।</p>
+
+        <a
+          class="btn"
+          href="https://amzn.in/d/0h8mmubL"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📦 Amazon 
+        </a>
+
+        <a
+          class="btn"
+          href="KINDLE_LINK_YAHAN_DALEIN"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📖 Amazon Kindle
+        </a>
+
+        <a
+          class="btn"
+          href="https://dl.flipkart.com/s/EfqVSrNNNN"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          🛒 Flipkart
+        </a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>मोबाइल रिपेयरिंग की संपूर्ण शिक्षा</h3>
+      <p>
+        आगामी पुस्तक — बेसिक से IC लेवल तक।
+      </p>
+    </div>
+
+  </section>
+
+  <section id="poetry">
+    <h2>✍️ मेरी कविताएँ</h2>
+
+    <div class="card">
+      <p>
+        SSDawar की डायरी से —
+        मेरी कलम से निकले शब्द, मेरे दिल और
+        जीवन की कहानी कहते हैं।
+      </p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 SSDawar | Made with ❤️ by Santosh Dawar</p>
+  </footer>
+
 </body>
 </html>
